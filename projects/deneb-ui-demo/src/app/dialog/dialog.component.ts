@@ -1,4 +1,4 @@
-import { Component, OnDestroy, ViewChild, ViewContainerRef, inject } from '@angular/core';
+import { Component, OnDestroy, ViewChild, ViewContainerRef, inject, ChangeDetectionStrategy } from '@angular/core';
 import { Subscription } from 'rxjs';
 import { ExampleDialog } from './example-dialog/example-dialog';
 import { UIDialog } from '../../../../irohalab/deneb-ui/src';
@@ -10,6 +10,7 @@ import { UIDialog } from '../../../../irohalab/deneb-ui/src';
 @Component({
     selector: 'dialog-demo',
     templateUrl: './dialog.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styles: [`
         .some-container {
             width: 800px;

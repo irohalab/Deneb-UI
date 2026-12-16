@@ -1,4 +1,4 @@
-import { Component, NgModule } from '@angular/core';
+import { Component, NgModule, ChangeDetectionStrategy } from '@angular/core';
 import {
     ComponentFixtureAutoDetect,
     inject,
@@ -40,6 +40,7 @@ describe('UIDialog', () => {
 
 @Component({
     selector: 'example-dialog',
+    changeDetection: ChangeDetectionStrategy.Eager,
     template: '<div class="dialog-content"><button type="button" (click)="dialogRef.close()"></button></div>'
 })
 class ExampleDialog {

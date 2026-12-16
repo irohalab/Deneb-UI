@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import {
     RoundGenerateSrcService,
     SRC_GENERATOR_SERVICE,
@@ -13,6 +13,7 @@ import {
         // {provide: SRC_GENERATOR_SERVICE, useClass: ResponsiveGenerateSrcService},
         { provide: SRC_GENERATOR_SERVICE, useClass: RoundGenerateSrcService }
     ],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [UIResponsiveImageWrapper]
 })
 export class ResponsiveImageComponent {

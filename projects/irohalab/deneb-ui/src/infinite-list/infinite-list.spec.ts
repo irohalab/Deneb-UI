@@ -1,6 +1,6 @@
 import {InfiniteList} from './infinite-list';
 import { ComponentFixture, fakeAsync, TestBed, tick, waitForAsync } from '@angular/core/testing';
-import {Component} from '@angular/core';
+import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {UIInfiniteListModule} from './index';
 import {By} from '@angular/platform-browser';
 import { DarkThemeService } from '../dark-theme.service';
@@ -78,6 +78,7 @@ describe('InfiniteList', () => {
             height: 300px;
         }
     `],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [UIInfiniteListModule]
 })
 class TestComponent {

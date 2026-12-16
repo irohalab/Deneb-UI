@@ -1,4 +1,4 @@
-import { Component, Input, ExistingProvider, forwardRef, Output, EventEmitter, OnInit, OnDestroy } from '@angular/core';
+import { Component, Input, ExistingProvider, forwardRef, Output, EventEmitter, OnInit, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { ControlValueAccessor, NG_VALUE_ACCESSOR } from '@angular/forms';
 import { Subscription } from 'rxjs';
 import { DARK_THEME, DarkThemeService } from '../dark-theme.service';
@@ -25,6 +25,7 @@ export const UI_TOGGLE_VALUE_ACCESSOR: ExistingProvider = {
     templateUrl: './toggle.html',
     styleUrls: ['./toggle.less'],
     providers: [UI_TOGGLE_VALUE_ACCESSOR],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [NgClass]
 })
 export class UIToggle implements ControlValueAccessor, OnInit, OnDestroy {

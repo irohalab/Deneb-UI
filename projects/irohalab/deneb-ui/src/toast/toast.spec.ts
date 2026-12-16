@@ -1,5 +1,5 @@
 import { animate, AnimationEvent, state, style, transition, trigger } from '@angular/animations';
-import { ApplicationRef, Component, EventEmitter, Input, NgModule } from '@angular/core';
+import { ApplicationRef, Component, EventEmitter, Input, NgModule, ChangeDetectionStrategy } from '@angular/core';
 import { inject, TestBed, waitForAsync } from '@angular/core/testing';
 import { NoopAnimationsModule } from '@angular/platform-browser/animations';
 import { UIToastModule } from './index';
@@ -84,6 +84,7 @@ describe('UIToast', () => {
         '[@flyIn]': '"in"',
         '(@flyIn.done)': 'uiLeaveAnimationDone($event)'
     },
+    changeDetection: ChangeDetectionStrategy.Eager,
     styles: [
         `
             :host{

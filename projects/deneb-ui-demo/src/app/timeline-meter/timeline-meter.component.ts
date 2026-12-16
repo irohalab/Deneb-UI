@@ -1,4 +1,4 @@
-import { Component, OnDestroy, OnInit, inject } from '@angular/core';
+import { Component, OnDestroy, OnInit, inject, ChangeDetectionStrategy } from '@angular/core';
 import { Subscription } from 'rxjs';
 import { DARK_THEME, DarkThemeService, UITimeLineMeter, InfiniteList, InfiniteForOf } from '../../../../irohalab/deneb-ui/src';
 import { NgClass } from '@angular/common';
@@ -21,6 +21,7 @@ import { NgClass } from '@angular/common';
             }
         `
     ],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [UITimeLineMeter, InfiniteList, InfiniteForOf, NgClass]
 })
 export class TimelineMeterExample implements OnInit, OnDestroy {

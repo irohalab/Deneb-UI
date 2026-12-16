@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { InfiniteService } from './infinite.service';
 import { InfiniteDataBucketsStub, InfiniteList, InfiniteForOf } from '../../../../irohalab/deneb-ui/src';
 import { ListItemExample } from './list-item/list-item.component';
@@ -24,6 +24,7 @@ import { ListItemExample } from './list-item/list-item.component';
         }
     `],
     providers: [InfiniteService],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [InfiniteList, InfiniteForOf, ListItemExample]
 })
 export class InfiniteListDemo implements OnInit {

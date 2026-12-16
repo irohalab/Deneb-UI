@@ -1,4 +1,4 @@
-import { Component, Input, Output, EventEmitter, OnInit, OnDestroy } from '@angular/core';
+import { Component, Input, Output, EventEmitter, OnInit, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { DARK_THEME, DarkThemeService } from '../dark-theme.service';
 import { Subscription } from 'rxjs';
 import { NgClass } from '@angular/common';
@@ -33,6 +33,7 @@ export interface PageNumber {
             border: 1px solid rgba(255, 255, 255, 0.08);
         }
     `],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [NgClass]
 })
 export class UIPagination implements OnInit, OnDestroy {

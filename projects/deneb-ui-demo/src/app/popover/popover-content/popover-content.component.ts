@@ -1,9 +1,10 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { UIPopoverContent, UIPopoverRef } from '../../../../../irohalab/deneb-ui/src';
 
 @Component({
     selector: 'popover-content',
     templateUrl: './popover-content.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styles: [`
         :host {
             display: block;

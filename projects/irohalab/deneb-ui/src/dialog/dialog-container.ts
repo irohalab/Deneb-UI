@@ -1,13 +1,14 @@
 import {
-    AfterViewInit,
-    Component,
-    ComponentRef,
-    EventEmitter, Injector,
-    Input, OnDestroy, OnInit,
-    Output, Type,
-    ViewChild,
-    ViewContainerRef,
-    ViewEncapsulation, ViewRef
+  AfterViewInit,
+  Component,
+  ComponentRef,
+  EventEmitter, Injector,
+  Input, OnDestroy, OnInit,
+  Output, Type,
+  ViewChild,
+  ViewContainerRef,
+  ViewEncapsulation, ViewRef,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import {UIDialogConfig} from './dialog';
 import { DARK_THEME, DarkThemeService } from '../dark-theme.service';
@@ -19,6 +20,7 @@ import { NgClass } from '@angular/common';
     templateUrl: './dialog-container.html',
     styleUrls: ['dialog-container.less'],
     encapsulation: ViewEncapsulation.None,
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [NgClass]
 })
 export class UIDialogContainer implements AfterViewInit, OnInit, OnDestroy {

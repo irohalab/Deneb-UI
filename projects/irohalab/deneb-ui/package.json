@@ -6,9 +6,9 @@
   "license": "Apache-2.0",
   "repository": "github:irohalab/Deneb-UI.git",
   "peerDependencies": {
-    "@angular/common": "19.x || 20.x || 21.x || 22.x",
-    "@angular/core": "19.x || 20.x || 21.x || 22.x",
-    "@angular/animations": "19.x || 20.x || 21.x || 22.x",
+    "@angular/common": "22.x",
+    "@angular/core": "22.x",
+    "@angular/animations": "22.x",
     "popper.js": "^1.12.9"
   },
   "dependencies": {

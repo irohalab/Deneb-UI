@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { UIPopoverModule } from './index';
 import { By } from '@angular/platform-browser';
 import { DarkThemeService } from '../dark-theme.service';
@@ -38,6 +38,7 @@ describe('UIPopover', () => {
 @Component({
     selector: 'test-cmp',
     template: '',
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [UIPopoverModule]
 })
 class TestComponent {
