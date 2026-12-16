@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { UIToggle } from '../../../../irohalab/deneb-ui/src';
 
@@ -11,6 +11,7 @@ import { UIToggle } from '../../../../irohalab/deneb-ui/src';
             color: #fff;
         }
     `],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [FormsModule, UIToggle]
 })
 export class ToggleDemo {

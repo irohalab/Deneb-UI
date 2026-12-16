@@ -3,8 +3,9 @@ import {fromEvent as observableFromEvent, Subscription} from 'rxjs';
 
 import {takeUntil, mergeMap, tap, filter, debounceTime} from 'rxjs/operators';
 import {
-    AfterViewInit, Component, ElementRef, EventEmitter, Input, OnChanges, OnDestroy, OnInit, Output, SimpleChanges,
-    ViewChild
+  AfterViewInit, Component, ElementRef, EventEmitter, Input, OnChanges, OnDestroy, OnInit, Output, SimpleChanges,
+  ViewChild,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import {isInRect} from '../core/helpers';
 import { DARK_THEME, DarkThemeService } from '../dark-theme.service';
@@ -16,6 +17,7 @@ export const SCROLL_DISTANCE = 10;
     selector: 'ui-scrollbar',
     templateUrl: 'scrollbar.html',
     styleUrls: ['scrollbar.less'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [NgClass]
 })
 export class UIScrollbar implements AfterViewInit, OnChanges, OnDestroy, OnInit {

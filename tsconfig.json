@@ -4,10 +4,9 @@
   "compilerOptions": {
     "paths": {
       "@irohalab/Deneb-UI": [
-        "dist/irohalab/deneb-ui"
+        "./dist/irohalab/deneb-ui"
       ]
     },
-    "baseUrl": "./",
     "outDir": "./dist/out-tsc",
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,

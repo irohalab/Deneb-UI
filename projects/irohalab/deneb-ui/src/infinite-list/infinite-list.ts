@@ -2,7 +2,7 @@
 import {fromEvent as observableFromEvent,  BehaviorSubject, Observable, Subscription } from 'rxjs';
 
 import {debounceTime, tap, skip, map, filter} from 'rxjs/operators';
-import { AfterViewInit, Component, ElementRef, Input, OnDestroy, Optional, Output, ViewChild } from '@angular/core';
+import { AfterViewInit, Component, ElementRef, Input, OnDestroy, Optional, Output, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { UITimeLineMeter } from '../timeline-meter';
 import { NgClass } from '@angular/common';
 
@@ -14,6 +14,7 @@ const INVALID_POSITION = -1;
     selector: 'infinite-list',
     templateUrl: 'infinite-list.html',
     styleUrls: ['infinite-list.less'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [NgClass]
 })
 export class InfiniteList implements AfterViewInit, OnDestroy {

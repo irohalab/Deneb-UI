@@ -1,4 +1,4 @@
-import {Component, OnInit} from '@angular/core';
+import {Component, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import { UIPagination } from '../../../../irohalab/deneb-ui/src';
 
 // require('semantic-ui-less/definitions/collections/menu.less');
@@ -7,6 +7,7 @@ import { UIPagination } from '../../../../irohalab/deneb-ui/src';
 @Component({
     selector: 'pagination-demo',
     templateUrl: './pagination.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [UIPagination]
 })
 export class PaginationDemo implements OnInit {

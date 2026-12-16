@@ -1,4 +1,4 @@
-import { Component, Input, OnDestroy, OnInit, inject } from '@angular/core';
+import { Component, Input, OnDestroy, OnInit, inject, ChangeDetectionStrategy } from '@angular/core';
 import { DARK_THEME, DarkThemeService, UIDialog, UIDialogRef } from '../../../../../irohalab/deneb-ui/src';
 import { Subscription } from 'rxjs';
 import { NgClass } from '@angular/common';
@@ -38,6 +38,7 @@ import { NgClass } from '@angular/common';
             align-items: center;
         }
     `],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [NgClass]
 })
 export class ExampleDialog implements OnInit, OnDestroy {

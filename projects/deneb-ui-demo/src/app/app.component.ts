@@ -1,5 +1,6 @@
 import {
-    Component, inject
+  Component, inject,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import { DARK_THEME, DarkThemeService, LIGHT_THEME, UIToggle } from '../../../irohalab/deneb-ui/src';
 import { RouterOutlet, RouterLink } from '@angular/router';
@@ -25,6 +26,7 @@ import { NgClass } from '@angular/common';
             }
         }
     `],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [RouterOutlet, RouterLink, FormsModule, UIToggle, NgClass]
 })
 export class App {

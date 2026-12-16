@@ -1,9 +1,10 @@
-import {Component, Input, OnDestroy, inject} from '@angular/core';
+import {Component, Input, OnDestroy, inject, ChangeDetectionStrategy} from '@angular/core';
 import {Subscription} from 'rxjs';
 import { InfiniteList, SCROLL_STATE } from '../../../../../irohalab/deneb-ui/src';
 @Component({
     selector: 'list-item-example',
     templateUrl: './list-item.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styles: [`
         .list-item-example {
             width: 100%;

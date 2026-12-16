@@ -2,11 +2,12 @@
 import {fromEvent as observableFromEvent, Subscription} from 'rxjs';
 
 import {map} from 'rxjs/operators';
-import {AfterViewInit, Component, DoCheck, ElementRef, OnDestroy, ViewChild} from '@angular/core';
+import {AfterViewInit, Component, DoCheck, ElementRef, OnDestroy, ViewChild, ChangeDetectionStrategy} from '@angular/core';
 import {UITimeLineMeter} from './timeline-meter';
 
 @Component({
     selector: 'ui-scrollable-content',
+    changeDetection: ChangeDetectionStrategy.Eager,
     template: `
         <div class="scrollable-content" #scrollableContent>
         </div>

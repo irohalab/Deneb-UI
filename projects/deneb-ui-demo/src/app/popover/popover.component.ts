@@ -1,4 +1,4 @@
-import { Component, ElementRef, ViewChild, inject } from '@angular/core';
+import { Component, ElementRef, ViewChild, inject, ChangeDetectionStrategy } from '@angular/core';
 import { PopoverContentComponent } from './popover-content/popover-content.component';
 import { UIPopover, UIPopoverDirective } from '../../../../irohalab/deneb-ui/src';
 
@@ -24,6 +24,7 @@ import { UIPopover, UIPopoverDirective } from '../../../../irohalab/deneb-ui/src
         }
 
     `],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [UIPopoverDirective]
 })
 export class PopoverComponent {

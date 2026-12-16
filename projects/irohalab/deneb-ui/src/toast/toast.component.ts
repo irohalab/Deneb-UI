@@ -1,10 +1,11 @@
 import {
-    Component,
-    EventEmitter, HostBinding,
-    Input,
-    OnDestroy, OnInit,
-    Output,
-    ViewEncapsulation
+  Component,
+  EventEmitter, HostBinding,
+  Input,
+  OnDestroy, OnInit,
+  Output,
+  ViewEncapsulation,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import {animate, state, style, transition, trigger, AnimationEvent} from '@angular/animations';
 import {UIToastRef} from './toast-ref';
@@ -32,6 +33,7 @@ import { Subscription } from 'rxjs';
         '(@fade.done)': 'uiLeaveAnimationDone($event)'
     },
     styleUrls: ['toast.less'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     encapsulation: ViewEncapsulation.Emulated
 })
 export class UIToastComponent implements OnInit, OnDestroy, UIToastAnimation {

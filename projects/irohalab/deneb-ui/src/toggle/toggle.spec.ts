@@ -1,7 +1,7 @@
 import { ComponentFixture, fakeAsync, flushMicrotasks, TestBed, tick, waitForAsync } from '@angular/core/testing';
 import { UIToggleModule } from './index';
 import { FormsModule } from '@angular/forms';
-import { Component, ViewChild } from '@angular/core';
+import { Component, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { UIToggle } from './toggle';
 import { By } from '@angular/platform-browser';
 import { DarkThemeService } from '../dark-theme.service';
@@ -62,6 +62,7 @@ describe('UIToggle', () => {
         <form>
             <ui-toggle [(ngModel)]="value" name="toggle1" (change)="onChange()"></ui-toggle>
         </form>`,
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [UIToggleModule, FormsModule]
 })
 class NgModelBasic {

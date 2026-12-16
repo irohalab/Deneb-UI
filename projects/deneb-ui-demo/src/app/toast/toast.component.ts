@@ -1,4 +1,4 @@
-import {Component, OnInit, inject} from '@angular/core';
+import {Component, OnInit, inject, ChangeDetectionStrategy} from '@angular/core';
 import { LONG_TOAST, UIToast, UIToastComponent, UIToastRef } from '../../../../irohalab/deneb-ui/src';
 
 // require('semantic-ui-less/definitions/collections/message.less');
@@ -31,6 +31,7 @@ const dummy_text = [
 
 @Component({
     selector: 'toast-demo',
+    changeDetection: ChangeDetectionStrategy.Eager,
     templateUrl: 'toast.html'
 })
 export class ToastDemo implements OnInit {

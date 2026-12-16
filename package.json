@@ -1,6 +1,6 @@
 {
   "name": "deneb-ui",
-  "version": "6.0.2",
+  "version": "7.0.0",
   "scripts": {
     "ng": "ng",
     "start": "ng serve --project Deneb-UI-Demo",
@@ -11,25 +11,26 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/animations": "^21.2.15",
-    "@angular/common": "^21.2.15",
-    "@angular/compiler": "^21.2.15",
-    "@angular/core": "^21.2.15",
-    "@angular/forms": "^21.2.15",
-    "@angular/platform-browser": "^21.2.15",
-    "@angular/platform-browser-dynamic": "^21.2.15",
-    "@angular/router": "^21.2.15",
+    "@angular/animations": "^22.3.3",
+    "@angular/common": "^22.3.3",
+    "@angular/compiler": "^22.3.3",
+    "@angular/core": "^22.3.3",
+    "@angular/forms": "^22.3.3",
+    "@angular/platform-browser": "^22.3.3",
+    "@angular/platform-browser-dynamic": "^22.3.3",
+    "@angular/router": "^22.3.3",
     "rxjs": "~7.5.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.1"
   },
   "devDependencies": {
-    "@angular/build": "^21.2.13",
-    "@angular/cli": "~21.2.13",
-    "@angular/compiler-cli": "^21.2.15",
+    "@angular/build": "^22.3.1",
+    "@angular/cli": "~22.3.1",
+    "@angular/compiler-cli": "^22.3.3",
     "@irohalab/semantic-ui": "^2.4.1",
     "@types/jasmine": "~4.0.0",
     "@types/node": "^24.12.4",
+    "istanbul-lib-instrument": "^6.0.3",
     "jasmine-core": "~4.3.0",
     "karma": "~6.4.0",
     "karma-chrome-launcher": "~3.1.0",
@@ -38,9 +39,9 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.0.0",
     "less": "^4.2.0",
-    "ng-packagr": "^21.2.3",
+    "ng-packagr": "^22.3.0",
     "popper.js": "^1.12.9",
     "puppeteer": "^18.0.5",
-    "typescript": "~5.9.3"
+    "typescript": "~6.0.3"
   }
 }
