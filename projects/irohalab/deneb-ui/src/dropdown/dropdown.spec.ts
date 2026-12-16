@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
 import {UIDropdownModule} from './index';
-import {Component} from '@angular/core';
+import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {By} from '@angular/platform-browser';
 import { DarkThemeService } from '../dark-theme.service';
 
@@ -89,6 +89,7 @@ describe('UIDropdown', () => {
 @Component({
     selector: 'test-cmp',
     template: '',
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [UIDropdownModule]
 })
 class TestComponent {

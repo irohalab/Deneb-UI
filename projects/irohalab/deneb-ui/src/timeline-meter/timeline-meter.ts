@@ -3,8 +3,9 @@ import {fromEvent as observableFromEvent, BehaviorSubject, Observable, Subscript
 
 import {debounceTime, tap, takeUntil, map, mergeMap, filter} from 'rxjs/operators';
 import {
-    AfterViewInit, Component, ElementRef, Input, OnChanges, OnDestroy, OnInit, SimpleChanges,
-    ViewChild
+  AfterViewInit, Component, ElementRef, Input, OnChanges, OnDestroy, OnInit, SimpleChanges,
+  ViewChild,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import {isInRect} from '../core/helpers';
 import {SCROLL_STATE, SCROLL_STOP_TIME_THRESHOLD} from '../infinite-list';
@@ -56,6 +57,7 @@ export const TOOLTIP_FADE_TIME = 800;
     selector: 'ui-timeline-meter',
     templateUrl: 'timeline-meter.html',
     styleUrls: ['timeline-meter.less'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [NgClass, UIScrollbar]
 })
 export class UITimeLineMeter implements AfterViewInit, OnInit, OnDestroy, OnChanges {

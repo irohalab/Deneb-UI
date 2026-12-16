@@ -2,7 +2,7 @@
 import {fromEvent as observableFromEvent,  Subscription } from 'rxjs';
 
 import {skip} from 'rxjs/operators';
-import { AfterViewInit, Component, HostBinding, HostListener, Input, OnDestroy, OnInit } from '@angular/core';
+import { AfterViewInit, Component, HostBinding, HostListener, Input, OnDestroy, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { Popover } from '../register';
 import { UIPopoverRef } from '../popover-ref';
 import { UIPopoverContent } from '../popover-content';
@@ -14,6 +14,7 @@ import { NgClass } from '@angular/common';
     selector: 'ui-basic-popover',
     templateUrl: './basic-popover.html',
     styleUrls: ['./basic-popover.less'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [NgClass]
 })
 export class BasicPopoverComponent extends UIPopoverContent implements AfterViewInit, OnInit, OnDestroy {

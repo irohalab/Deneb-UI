@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
 import { UIInfiniteListModule } from '../infinite-list';
 import { UITimelineMeterModule } from './index';
@@ -55,6 +55,7 @@ describe('UITimelineMeter', () => {
         /*    font-size: 16px;*/
         /*}*/
     `],
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [UIInfiniteListModule, UITimelineMeterModule]
 })
 class TestComponent {
